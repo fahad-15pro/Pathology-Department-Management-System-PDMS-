@@ -1,0 +1,81 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>PDMS_GR1</RootNamespace>
+    <AssemblyName>PDMS_GR1</AssemblyName>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Include="Database\PDMS_DB.sql" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Data.SqlClient" Version="7.0.1" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Compile Update="LoginForm.Designer.cs">
+      <DependentUpon>LoginForm.cs</DependentUpon>
+    </Compile>
+    <Compile Update="RegisterForm.Designer.cs">
+      <DependentUpon>RegisterForm.cs</DependentUpon>
+    </Compile>
+    <Compile Update="DoctorRegistrationForm.Designer.cs">
+      <DependentUpon>DoctorRegistrationForm.cs</DependentUpon>
+    </Compile>
+    <Compile Update="PatientRegistrationForm.Designer.cs">
+      <DependentUpon>PatientRegistrationForm.cs</DependentUpon>
+    </Compile>
+    <Compile Update="UI\Admin\AdminDashboard.Designer.cs">
+      <DependentUpon>AdminDashboard.cs</DependentUpon>
+    </Compile>
+    <Compile Update="UI\Doctor\DoctorDashboard.Designer.cs">
+      <DependentUpon>DoctorDashboard.cs</DependentUpon>
+    </Compile>
+    <Compile Update="UI\Patient\PatientDashboard.Designer.cs">
+      <DependentUpon>PatientDashboard.cs</DependentUpon>
+    </Compile>
+    <Compile Update="UI\Common\AppointmentsControl.Designer.cs">
+      <DependentUpon>AppointmentsControl.cs</DependentUpon>
+    </Compile>
+    <Compile Update="UI\Common\CatalogControl.Designer.cs">
+      <DependentUpon>CatalogControl.cs</DependentUpon>
+    </Compile>
+    <Compile Update="UI\Common\DashboardControl.Designer.cs">
+      <DependentUpon>DashboardControl.cs</DependentUpon>
+    </Compile>
+    <Compile Update="UI\Common\PatientHistoryControl.Designer.cs">
+      <DependentUpon>PatientHistoryControl.cs</DependentUpon>
+    </Compile>
+    <Compile Update="UI\Common\PaymentsControl.Designer.cs">
+      <DependentUpon>PaymentsControl.cs</DependentUpon>
+    </Compile>
+    <Compile Update="UI\Common\ProfileControl.Designer.cs">
+      <DependentUpon>ProfileControl.cs</DependentUpon>
+    </Compile>
+    <Compile Update="UI\Common\ReportsControl.Designer.cs">
+      <DependentUpon>ReportsControl.cs</DependentUpon>
+    </Compile>
+    <Compile Update="UI\Common\UsersControl.Designer.cs">
+      <DependentUpon>UsersControl.cs</DependentUpon>
+    </Compile>
+    <Compile Update="Properties\Resources.Designer.cs">
+      <DesignTime>True</DesignTime>
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+  </ItemGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Update="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+  </ItemGroup>
+
+</Project>
